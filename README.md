@@ -36,6 +36,10 @@
 
 [![My Skills](https://skillicons.dev/icons?i=mysql)](https://skillicons.dev)
 
+![Static Badge](https://img.shields.io/badge/Testing-APIs-pink)
+
+[![My Skills](https://skillicons.dev/icons?i=postman)](https://skillicons.dev)
+
 ![Static Badge](https://img.shields.io/badge/IDE_(Integrated_Development_Environment)-orange)
 
 [![My Skills](https://skillicons.dev/icons?i=vscode,git)](https://skillicons.dev)

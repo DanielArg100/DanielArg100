@@ -54,8 +54,8 @@
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=DanielArg100&theme=tokyonight)
 
-![](./profile-summary-card-output/radical/0-profile-details.svg)
-![](./profile-summary-card-output/radical/1-repos-per-language.svg)
-![](./profile-summary-card-output/radical/2-most-commit-language.svg)
-![](./profile-summary-card-output/radical/3-stats.svg)
-![](./profile-summary-card-output/radical/4-productive-time.svg)
+![](./profile-summary-card-output/monokai/0-profile-details.svg)
+![](./profile-summary-card-output/monokai/1-repos-per-language.svg)
+![](./profile-summary-card-output/monokai/2-most-commit-language.svg)
+![](./profile-summary-card-output/monokai/3-stats.svg)
+![](./profile-summary-card-output/monokai/4-productive-time.svg)

@@ -20,42 +20,85 @@
 </div>
 <br><br>
 
-![Static Badge](https://img.shields.io/badge/Front-End-blue)
+<div align="center">
+  
+  ![](./profile-summary-card-output/monokai/0-profile-details.svg)
+</div>
 
-[![My Skills](https://skillicons.dev/icons?i=js,html,css,godot)](https://skillicons.dev)
+<h2 align="center">💻 technologies 🗿</h2>
 
-![Static Badge](https://img.shields.io/badge/Frameworks-Library's-green)
+<table align="center">
+<tr>
+<td align="center" width="33%">
 
-[![My Skills](https://skillicons.dev/icons?i=bootstrap,react)](https://skillicons.dev)
+<strong>Front-End</strong><br><br>
+<img src="https://skillicons.dev/icons?i=js,html,css" />
 
-![Static Badge](https://img.shields.io/badge/Back-End-red)
+</td>
+<td align="center" width="33%">
 
-[![My Skills](https://skillicons.dev/icons?i=java,py,nodejs)](https://skillicons.dev)
+<strong>Frameworks & Libraries</strong><br><br>
+<img src="https://skillicons.dev/icons?i=bootstrap,react" />
 
-![Static Badge](https://img.shields.io/badge/Data-Base-purple)
+</td>
+<td align="center" width="33%">
 
-[![My Skills](https://skillicons.dev/icons?i=mysql)](https://skillicons.dev)
+<strong>Back-End</strong><br><br>
+<img src="https://skillicons.dev/icons?i=py,nodejs" />
 
-![Static Badge](https://img.shields.io/badge/Testing-APIs-pink)
+</td>
+</tr>
 
-[![My Skills](https://skillicons.dev/icons?i=postman)](https://skillicons.dev)
+<tr>
+<td align="center" width="33%">
 
-![Static Badge](https://img.shields.io/badge/IDE_(Integrated_Development_Environment)-orange)
+<strong>Databases</strong><br><br>
+<img src="https://skillicons.dev/icons?i=sqlite" />
 
-[![My Skills](https://skillicons.dev/icons?i=vscode,git)](https://skillicons.dev)
+</td>
+<td align="center" width="33%">
 
-![Static Badge](https://img.shields.io/badge/embedded_system_programming-Bundler-cyan)
+<strong>Testing & APIs</strong><br><br>
+<img src="https://skillicons.dev/icons?i=postman" />
 
-[![My Skills](https://skillicons.dev/icons?i=arduino)](https://skillicons.dev)
+</td>
+<td align="center" width="33%">
 
-![Static Badge](https://img.shields.io/badge/Online-Platforms-lime)
+<strong>IDE & Tools</strong><br><br>
+<img src="https://skillicons.dev/icons?i=vscode,git" />
 
-[![My Skills](https://skillicons.dev/icons?i=github)](https://skillicons.dev)
+</td>
+</tr>
 
-![GitHub Streak](https://streak-stats.demolab.com?user=DanielArg100&theme=tokyonight)
+<tr>
+<td align="center" width="33%">
 
-![](./profile-summary-card-output/monokai/0-profile-details.svg)
+<strong>Embedded Systems</strong><br><br>
+<img src="https://skillicons.dev/icons?i=arduino" />
+
+</td>
+<td align="center" width="33%">
+
+<strong>Online Platforms</strong><br><br>
+<img src="https://skillicons.dev/icons?i=github" />
+
+</td>
+<td align="center" width="33%">
+
+<strong>Game Development</strong><br><br>
+<img src="https://skillicons.dev/icons?i=godot,blender" />
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
 ![](./profile-summary-card-output/monokai/1-repos-per-language.svg)
 ![](./profile-summary-card-output/monokai/2-most-commit-language.svg)
 ![](./profile-summary-card-output/monokai/3-stats.svg)
 ![](./profile-summary-card-output/monokai/4-productive-time.svg)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=DanielArg100&theme=monokai)
+
+</div>

@@ -1,0 +1,19 @@
+name: Generar Tarjetas de Perfil
+
+on:
+  schedule: # Se ejecuta automáticamente cada 24 horas
+    - cron: "0 0 * * *"
+  workflow_dispatch: # Permite ejecutarlo manualmente desde la pestaña Actions
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    name: Generar SVG
+    steps:
+      - uses: actions/checkout@v4
+      - uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          THEME: tokyonight # Puedes cambiar el tema (ej: radical, dracula, monokai, default)

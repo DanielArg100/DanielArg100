@@ -54,4 +54,8 @@
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=DanielArg100&theme=tokyonight)
 
-<img height="230em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=DanielArg100&layout=compact&langs_count=8&theme=algolia"/>
+![](./profile-summary-card-output/tokyonight/0-profile-details.svg)
+![](./profile-summary-card-output/tokyonight/1-repos-per-language.svg)
+![](./profile-summary-card-output/tokyonight/2-most-commit-language.svg)
+![](./profile-summary-card-output/tokyonight/3-stats.svg)
+![](./profile-summary-card-output/tokyonight/4-productive-time.svg)
